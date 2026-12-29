@@ -8,12 +8,12 @@
 
 ## Страницы справочника
 
-- [Листогибочные станки, листогибочные прессы и вальцы: как подобрать оборудование](https://example.invalid/)
-- [Ручной листогиб, сегментная балка или гидравлический пресс](https://example.invalid/vybor/)
-- [Классы листогибов, листогибочных прессов и вальцов](https://example.invalid/katalog/)
-- [Усилие гибки, V-матрица и вальцовка обечаек](https://example.invalid/ekspluataciya/)
-- [Ошибки при выборе листогиба и вальцов](https://example.invalid/oshibki/)
-- [О проекте](https://example.invalid/o-proekte/)
+- [Листогибочные станки, листогибочные прессы и вальцы: как подобрать оборудование](https://listogiby-valtsy-gu4e.ipfs.4everland.app/)
+- [Ручной листогиб, сегментная балка или гидравлический пресс](https://listogiby-valtsy-gu4e.ipfs.4everland.app/vybor/)
+- [Классы листогибов, листогибочных прессов и вальцов](https://listogiby-valtsy-gu4e.ipfs.4everland.app/katalog/)
+- [Усилие гибки, V-матрица и вальцовка обечаек](https://listogiby-valtsy-gu4e.ipfs.4everland.app/ekspluataciya/)
+- [Ошибки при выборе листогиба и вальцов](https://listogiby-valtsy-gu4e.ipfs.4everland.app/oshibki/)
+- [О проекте](https://listogiby-valtsy-gu4e.ipfs.4everland.app/o-proekte/)
 
 ## Выбор по задачам
 
